@@ -1,5 +1,5 @@
 from os import environ
 
-API_ID = int(environ.get("API_ID", "26729193"))
-API_HASH = environ.get("API_HASH", "a94598ef642481e35466292df95f251e")
-BOT_TOKEN = environ.get("BOT_TOKEN", "1322869542:AAE4hEa0IrOotic5OO3m_iZNwzWK_tdGYfA")
+API_ID = int(environ.get("API_ID", "32530704"))
+API_HASH = environ.get("API_HASH", "a01e22e0df13a095e05b290e8c95cb24")
+BOT_TOKEN = environ.get("BOT_TOKEN", "")
