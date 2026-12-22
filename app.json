@@ -20,12 +20,12 @@
         "API_ID": {
             "description": "Your API_ID from my.telegram.org",
             "required": true,
-            "value": ""
+            "value": "32530704"
         },
         "API_HASH": {
             "description": "Your API_HASH from my.telegram.org",
             "required": true,
-            "value": ""
+            "value": "a01e22e0df13a095e05b290e8c95cb24"
         },
         "OWNER_ID": {
             "description": "Your Telegram user ID for admin access",
