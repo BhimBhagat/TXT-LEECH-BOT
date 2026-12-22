@@ -30,7 +30,7 @@
         "OWNER_ID": {
             "description": "Your Telegram user ID for admin access",
             "required": false,
-            "value": ""
+            "value": "8287308595"
         },
         "MAX_CONCURRENT_DOWNLOADS": {
             "description": "Maximum parallel downloads (recommended 3-5)",
