@@ -382,7 +382,7 @@ def main():
     for sig in (signal.SIGTERM, signal.SIGINT, signal.SIGQUIT):
         loop.add_signal_handler(
             sig,
-            lambda s=sig: asyncio.create_task(shutdown(s, loop))
+            lambda s=sig: asyncio.create_task(shutdown(s, loop)))
     
     # Set up exception handler
     loop.set_exception_handler(handle_exception)
